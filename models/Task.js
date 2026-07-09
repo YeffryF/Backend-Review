@@ -10,7 +10,7 @@ const Task = dbConnection.define('Task', {
         }
     },
     priority: {
-        type: DataTypes.STRING,
+        type: DataTypes.INTEGER,
         defaultValue: 1,
     },
     status: {
